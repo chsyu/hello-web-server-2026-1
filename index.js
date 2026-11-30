@@ -1,5 +1,5 @@
 const listEl = document.querySelector('#list');
-const API_BASE = 'https://hello-api-server-2026.vercel.app/api/posts';
+const API_BASE = 'https://hello-api-server-2026-1.vercel.app/api/posts';
 
 const setMessage = (text, tone = 'muted') => {
   listEl.replaceChildren();
